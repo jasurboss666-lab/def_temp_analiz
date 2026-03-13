@@ -1,0 +1,21 @@
+#temperature analisis
+def calculate_temp(city, temp):
+    if temp<0:
+        condition="Freezing"
+
+    elif 0<=temp<=15:
+        condition="Cold"
+
+    elif 16<=temp<=25:
+        condition="Warm"
+
+    else:
+        condition="Hot"
+
+    return f"{city} weather is {condition}"
+
+print(calculate_temp("baku", 18))
+print(calculate_temp("Gence", 22))
+print(calculate_temp("Shamxi", -10))
+print(calculate_temp("london", 13))
+print(calculate_temp("Dubai", 43)) 
